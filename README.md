@@ -10,9 +10,9 @@ Currently studying BCIT at NED University in Karachi toward becoming an AI engin
 
 ### Recent pushes
 <!-- recent_pushes starts -->
-[HackInsight](https://github.com/Ali-HF/HackInsight) - 26 minutes ago
+[HackInsight](https://github.com/Ali-HF/HackInsight) - 5 hours ago
 
-[lab](https://github.com/Ali-HF/lab) - 9 days ago
+[lab](https://github.com/Ali-HF/lab) - 10 days ago
 
 [ned-3d-dsa-visualizer](https://github.com/Ali-HF/ned-3d-dsa-visualizer) - 19 days ago
 
