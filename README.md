@@ -10,15 +10,15 @@ Currently studying BCIT at NED University in Karachi toward becoming an AI engin
 
 ### Recent pushes
 <!-- recent_pushes starts -->
-[HackInsight](https://github.com/Ali-HF/HackInsight) - 7 minutes ago
+[Ali-HF.github.io](https://github.com/Ali-HF/Ali-HF.github.io) - just now
+
+[AIR-proto](https://github.com/Ali-HF/AIR-proto) - just now
+
+[HackInsight](https://github.com/Ali-HF/HackInsight) - 4 hours ago
 
 [lab](https://github.com/Ali-HF/lab) - 20 days ago
 
-[ned-3d-dsa-visualizer](https://github.com/Ali-HF/ned-3d-dsa-visualizer) - 29 days ago
-
-[earth-jukebox-pakistan](https://github.com/Ali-HF/earth-jukebox-pakistan) - 1 month ago
-
-[blog](https://github.com/Ali-HF/blog) - 1 month ago
+[ned-3d-dsa-visualizer](https://github.com/Ali-HF/ned-3d-dsa-visualizer) - 30 days ago
 <!-- recent_pushes ends -->
 More [recent pushes](https://github.com/Ali-HF?tab=repositories)
 </td><td valign="top" width="34%">
@@ -32,6 +32,8 @@ More on [ali-hf.github.io](https://ali-hf.github.io)
 
 ### TIL
 <!-- tils starts -->
+[Standardizing Repository READMEs Across a Portfolio](til/2026-12-17-consistent-readmes.md) - 2026-12-17
+
 [Using HTML comment markers to rewrite a README](til/2026-11-07-readme-markers.md) - 2026-11-07
 <!-- tils ends -->
 More in [til/](til/)
