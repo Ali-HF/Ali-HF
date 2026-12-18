@@ -10,15 +10,15 @@ Currently studying BCIT at NED University in Karachi toward becoming an AI engin
 
 ### Recent pushes
 <!-- recent_pushes starts -->
-[webrtc-call-app](https://github.com/Ali-HF/webrtc-call-app) - 18 hours ago
+[webrtc-call-app](https://github.com/Ali-HF/webrtc-call-app) - yesterday
 
-[small-software-cloud](https://github.com/Ali-HF/small-software-cloud) - 18 hours ago
+[small-software-cloud](https://github.com/Ali-HF/small-software-cloud) - yesterday
 
-[room-scheduler](https://github.com/Ali-HF/room-scheduler) - 18 hours ago
+[room-scheduler](https://github.com/Ali-HF/room-scheduler) - yesterday
 
-[rainwise-karachi](https://github.com/Ali-HF/rainwise-karachi) - 18 hours ago
+[rainwise-karachi](https://github.com/Ali-HF/rainwise-karachi) - yesterday
 
-[professional-ethics-rag](https://github.com/Ali-HF/professional-ethics-rag) - 18 hours ago
+[professional-ethics-rag](https://github.com/Ali-HF/professional-ethics-rag) - yesterday
 <!-- recent_pushes ends -->
 More [recent pushes](https://github.com/Ali-HF?tab=repositories)
 </td><td valign="top" width="34%">
