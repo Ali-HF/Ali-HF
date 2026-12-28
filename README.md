@@ -10,7 +10,7 @@ Currently studying BCIT at NED University in Karachi toward becoming an AI engin
 
 ### Recent pushes
 <!-- recent_pushes starts -->
-[EGO](https://github.com/Ali-HF/EGO) - 3 days ago
+[EGO](https://github.com/Ali-HF/EGO) - 4 days ago
 
 [webrtc-call-app](https://github.com/Ali-HF/webrtc-call-app) - 10 days ago
 
